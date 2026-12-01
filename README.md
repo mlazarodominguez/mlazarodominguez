@@ -1,5 +1,7 @@
 <div align="center">
 
+<p align="right"><strong>English</strong> · <a href="./README.es.md">Español</a></p>
+
 # Miguel Lázaro
 
 **Creator of [Orbyx](https://github.com/orbyx-systems)** · Building local-first developer tools, autonomous coding-agent workflows, and multi-IDE telemetry systems.
